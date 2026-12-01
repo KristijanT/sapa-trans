@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     "Šapa Trans",
   ],
   alternates: { canonical: "/" },
+    verification: {
+    google: "URiXDRg3xk9pXXYnfx4TJOcfmGipNW39_GVlnky_Qic",
+  },
   openGraph: {
     title: "Šapa Trans – Prevoz kućnih ljubimaca",
     description: "Siguran, human i profesionalan prevoz. Srbija i cela Evropa.",
